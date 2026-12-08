@@ -22,4 +22,8 @@ Empecé hacia 2020 con un servidor de Minecraft; después vinieron hostings prop
 
 Disponible para freelance desde Chile (UTC-3). Escríbeme a [bvirondev@proton.me](mailto:bvirondev@proton.me), cuéntame tu idea en el [formulario del portfolio](https://bairon.me/#contacto) o búscame en Discord como [bviron](https://discord.com/users/927263219326799894).
 
+## License
+
+Sin licencia: todos los derechos reservados. Si quieres usar parte del material, escríbeme a [bvirondev@proton.me](mailto:bvirondev@proton.me).
+
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/firma-dark.png"><img src="assets/firma-light.png" width="220" height="96" alt="Firma de Bairon M."></picture></p>
